@@ -1,85 +1,74 @@
-📌 Third-Party REST API Integration – Spring Boot
-🚀 Project Overview
+# 📌 Third-Party REST API Integration – Spring Boot
 
-This project demonstrates how to consume a third-party REST API using Spring Boot.
-It shows how an application can communicate with external services, retrieve data, and process responses.
+## 🚀 Project Overview
+This project demonstrates how to consume a third-party REST API using Spring Boot.  
+It showcases how a Spring Boot application communicates with external services, retrieves data, and processes JSON responses.
 
-The project is designed for learning and practice purposes, focusing on clean structure and best practices.
+The project is created for learning and practice purposes, following a clean controller–service architecture.
 
-🛠️ Technologies Used
+---
 
-Java
+## 🛠️ Technologies Used
+- Java  
+- Spring Boot  
+- RestTemplate / WebClient / OpenFeign  
+- Maven  
+- JSON  
+- REST APIs
 
-Spring Boot
+---
 
-RestTemplate / WebClient / OpenFeign (choose what you used)
+## 🎯 Features
+✔ Consume external REST API  
+✔ Handle HTTP requests and responses  
+✔ Map JSON responses to Java objects  
+✔ Basic exception handling  
+✔ Clean layered architecture
 
-Maven
+---
 
-JSON
-
-REST APIs
-
-🎯 Features
-
-✔ Consume external REST API
-✔ Handle HTTP requests & responses
-✔ JSON response mapping to Java objects
-✔ Exception handling
-✔ Simple controller-service architecture
-
-🔗 API Details
-
-Third-Party API Used: <API Name or URL>
-
-Method Type: GET / POST / etc.
-
-Purpose: Fetch data from external service
+## 🔗 API Details
+- **Third-Party API Used:** <API Name / URL>  
+- **HTTP Method:** GET / POST / etc.  
+- **Purpose:** Fetch data from external service  
 
 Example:
 
 GET https://dummyjson.com/todos/1
-📂 Project Structure
 
-Controller Layer → Handles incoming HTTP requests
+---
 
-Service Layer → Contains API calling logic
+## 📂 Project Structure
+- Controller Layer → Handles incoming HTTP requests  
+- Service Layer → Contains third-party API calling logic  
+- Model / DTO → Maps JSON responses to Java objects  
+- Configuration → RestTemplate / WebClient bean setup
 
-Model / DTO → Maps JSON responses
+---
 
-Configuration → RestTemplate / WebClient bean setup
+## ▶ How to Run the Project
+1. Clone the repository  
+   git clone <your-repo-url>
 
-▶ How to Run the Project
+2. Open the project in IntelliJ / Eclipse  
 
-Clone the repository
+3. Run the Spring Boot application  
 
-git clone <your-repo-url>
+4. Access the endpoint using browser or Postman  
+   http://localhost:8080/<your-endpoint>
 
-Open the project in IntelliJ / Eclipse
+---
 
-Run the Spring Boot application
+## 📖 Learning Purpose
+This project helps in understanding:
+- Third-party API integration in Spring Boot  
+- REST communication handling  
+- JSON to Java object mapping
 
-Access API endpoint via browser or Postman
+---
 
-Example:
-
-http://localhost:8080/<your-endpoint>
-📖 Learning Purpose
-
-This project was built to understand:
-
-How third-party API integration works
-
-How Spring Boot handles REST communication
-
-How JSON responses are converted into Java objects
-
-✅ Future Improvements
-
-Add multiple API integrations
-
-Add logging & monitoring
-
-Add unit tests
-
-Add authentication if needed
+## ✅ Future Improvements
+- Add multiple API integrations  
+- Add logging and monitoring  
+- Add unit testing  
+- Add authentication if required
